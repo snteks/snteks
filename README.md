@@ -25,6 +25,7 @@ I design and build secure, compliance-ready platforms on AWS: multi-account arch
 | 🧱 **Infrastructure as Code** | OpenTofu / Terraform, Terragrunt, reusable module libraries |
 | 🪪 **Identity & access** | Entra ID SAML federation, ABAC, permission boundaries, delegated IAM admin |
 | 🤖 **AI infrastructure** | Secure, budget-controlled LLM gateways and private LLM-powered applications on Amazon Bedrock |
+| 📊 **AIOps & ML** | MLflow-integrated ML pipelines for log anomaly detection and metric prediction across infrastructure services |
 
 ---
 
