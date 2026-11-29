@@ -43,6 +43,19 @@ I design and build secure, compliance-ready platforms on AWS: multi-account arch
 | [**jira-dc-aws-iac-reference**]([REPO URL]) | Terraform + Ansible deployment with WAFv2, KMS everywhere, SSM-only access, and a parallel-standup migration with rollback |
 | [**aiops-mlflow**](https://github.com/snteks/aiops-mlflow) | ML-powered AIOps platform with MLflow integration for log anomaly detection and metric prediction across infrastructure services |
 
+<details>
+<summary>📸 aiops-mlflow dashboard</summary>
+
+**Training Overview** — Loss curves, MSE distribution, hyperparameters from MLflow
+
+![Training Overview](https://raw.githubusercontent.com/snteks/aiops-mlflow/main/docs/images/dashboard-training-overview.png)
+
+**Live Inference** — Real-time anomaly detection with injected spike markers
+
+![Live Inference](https://raw.githubusercontent.com/snteks/aiops-mlflow/main/docs/images/dashboard-live-inference.png)
+
+</details>
+
 ---|---|
 | [**eks-gitops-platform-reference**]([REPO URL]) | OpenTofu + Terragrunt EKS platform with Cilium default-deny, Pod Security restricted, External Secrets, and ArgoCD App-of-Apps |
 | [**aws-saml-abac-federation**]([REPO URL]) | Entra ID → standalone AWS accounts with session-tag ABAC, permission boundaries, and session-revocation automation |
