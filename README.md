@@ -6,7 +6,7 @@
 
 # Hi, I'm Sreeram Pasham 👋
 
-**Freelance Cloud Architect & DevSecOps Engineer**
+**AI Cloud Architect & DevSecOps Architect**
 
 I design and build secure, compliance-ready platforms on AWS: multi-account architecture, Kubernetes (EKS) platforms, identity federation, and Infrastructure as Code with security built into the pipeline.
 
@@ -35,7 +35,7 @@ I design and build secure, compliance-ready platforms on AWS: multi-account arch
 
 | Project | What it shows |
 |---|---|
-| [**aws-multi-tenant-platform-reference**]([REPO URL]) | OpenTofu + Terragrunt multi-account platform: EKS with Cilium, Transit Gateway, Network Firewall, Entra ID SAML → AWS with ABAC role elevation and permission boundaries, and OIDC-based CI/CD with drift detection |
+| [**aws-multi-tenant-platform-reference**](https://github.com/snteks/platform-infra) | OpenTofu + Terragrunt multi-account platform: EKS with Cilium, Transit Gateway, Network Firewall, Entra ID SAML → AWS with ABAC role elevation and permission boundaries, and OIDC-based CI/CD with drift detection |
 | [**platform-gitops**](https://github.com/snteks/platform-gitops) | Multi-tenant ArgoCD GitOps: tenant-isolated AppProjects and ApplicationSets, gated dev → prod promotion, Karpenter node pools, and Kyverno policy enforcement |
 | [**litellm-bedrock-gateway-eks**]([REPO URL]) | LLM gateway on EKS with per-user budgets, rate limits, and IRSA scoped to specific Bedrock models |
 | [**aws-private-llm-app-reference**]([REPO URL]) | CloudFront + WAF in front of a fully private ALB (VPC Origins), NAT-free Fargate, Bedrock over VPC endpoints, Cognito PKCE, and a Step Functions refresh pipeline |
