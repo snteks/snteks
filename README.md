@@ -42,6 +42,7 @@ I design and build secure, compliance-ready platforms on AWS: multi-account arch
 | [**aws-private-egress-network-firewall**]([REPO URL]) | Zero-internet-egress workloads with domain-allowlisted Network Firewall and SSM-only access |
 | [**jira-dc-aws-iac-reference**]([REPO URL]) | Terraform + Ansible deployment with WAFv2, KMS everywhere, SSM-only access, and a parallel-standup migration with rollback |
 | [**aiops-mlflow**](https://github.com/snteks/aiops-mlflow) | ML-powered AIOps platform with MLflow integration for log anomaly detection and metric prediction across infrastructure services |
+| [**github-actions-oidc-terraform**](https://github.com/snteks/cicd) | Reusable workflows: OIDC auth, plan/apply, drift detection with auto-issues, canary-gated rollouts |
 
 <details>
 <summary>📸 aiops-mlflow dashboard</summary>
