@@ -31,7 +31,7 @@ I design and build secure, compliance-ready platforms on AWS: multi-account arch
 
 ## Featured projects
 
-> Reference implementations built from scratch to demonstrate patterns I use in production. No client code or data.
+> Reference implementations built from scratch to demonstrate patterns I use in production.
 
 | Project | What it shows |
 |---|---|
@@ -60,7 +60,7 @@ I design and build secure, compliance-ready platforms on AWS: multi-account arch
 | [**eks-gitops-platform-reference**]([REPO URL]) | OpenTofu + Terragrunt EKS platform with Cilium default-deny, Pod Security restricted, External Secrets, and ArgoCD App-of-Apps |
 | [**aws-saml-abac-federation**]([REPO URL]) | Entra ID → standalone AWS accounts with session-tag ABAC, permission boundaries, and session-revocation automation |
 | [**litellm-bedrock-gateway-eks**]([REPO URL]) | LLM gateway on EKS with per-user budgets, rate limits, and IRSA scoped to specific Bedrock models |
-| [**github-actions-oidc-terraform**]([REPO URL]) | Reusable workflows: OIDC auth, plan/apply, drift detection with auto-issues, canary-gated rollouts |
+| [**github-actions-oidc-terraform**](https://github.com/snteks/cicd) | Reusable workflows: OIDC auth, plan/apply, drift detection with auto-issues, canary-gated rollouts |
 | [**aws-private-egress-network-firewall**]([REPO URL]) | Zero-internet-egress workloads with domain-allowlisted Network Firewall and SSM-only access |
 | [**aws-private-llm-app-reference**]([REPO URL]) | CloudFront + WAF in front of a fully private ALB (VPC Origins), NAT-free Fargate, Bedrock over VPC endpoints, Cognito PKCE, and a Step Functions refresh pipeline |
 
