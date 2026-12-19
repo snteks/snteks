@@ -57,13 +57,6 @@ I design and build secure, compliance-ready platforms on AWS: multi-account arch
 
 </details>
 
----|---|
-| [**eks-gitops-platform-reference**]([REPO URL]) | OpenTofu + Terragrunt EKS platform with Cilium default-deny, Pod Security restricted, External Secrets, and ArgoCD App-of-Apps |
-| [**aws-saml-abac-federation**]([REPO URL]) | Entra ID → standalone AWS accounts with session-tag ABAC, permission boundaries, and session-revocation automation |
-| [**litellm-bedrock-gateway-eks**]([REPO URL]) | LLM gateway on EKS with per-user budgets, rate limits, and IRSA scoped to specific Bedrock models |
-| [**github-actions-oidc-terraform**](https://github.com/snteks/cicd) | Reusable workflows: OIDC auth, plan/apply, drift detection with auto-issues, canary-gated rollouts |
-| [**aws-private-egress-network-firewall**]([REPO URL]) | Zero-internet-egress workloads with domain-allowlisted Network Firewall and SSM-only access |
-| [**aws-private-llm-app-reference**]([REPO URL]) | CloudFront + WAF in front of a fully private ALB (VPC Origins), NAT-free Fargate, Bedrock over VPC endpoints, Cognito PKCE, and a Step Functions refresh pipeline |
 
 ---
 
@@ -79,7 +72,15 @@ I design and build secure, compliance-ready platforms on AWS: multi-account arch
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
-**Also:** Terragrunt · Kustomize · Helm · Kyverno · External Secrets Operator · Karpenter · Prometheus / Grafana · Bash
+![Terragrunt](https://img.shields.io/badge/Terragrunt-5C4EE5?style=flat&logo=terraform&logoColor=white)
+![Kustomize](https://img.shields.io/badge/Kustomize-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white)
+![Kyverno](https://img.shields.io/badge/Kyverno-FF9800?style=flat&logo=kubernetes&logoColor=white)
+![External Secrets](https://img.shields.io/badge/External_Secrets-6C47FF?style=flat&logo=kubernetes&logoColor=white)
+![Karpenter](https://img.shields.io/badge/Karpenter-FF6F00?style=flat&logo=amazonaws&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
 
 ---
 
