@@ -37,12 +37,15 @@ I design and build secure, compliance-ready platforms on AWS: multi-account arch
 |---|---|
 | [**aws-multi-tenant-platform-reference**](https://github.com/snteks/platform-infra) | OpenTofu + Terragrunt multi-account platform: EKS with Cilium, Transit Gateway, Network Firewall, Entra ID SAML → AWS with ABAC role elevation and permission boundaries, and OIDC-based CI/CD with drift detection |
 | [**platform-gitops**](https://github.com/snteks/platform-gitops) | Multi-tenant ArgoCD GitOps: tenant-isolated AppProjects and ApplicationSets, gated dev → prod promotion, Karpenter node pools, and Kyverno policy enforcement |
+| [**aiops-mlflow**](https://github.com/snteks/aiops-mlflow) | ML-powered AIOps platform with MLflow integration for log anomaly detection and metric prediction across infrastructure services |
+| [**github-actions-oidc-terraform**](https://github.com/snteks/cicd) | Reusable workflows: OIDC auth, plan/apply, drift detection with auto-issues, canary-gated rollouts |
+
+<!--
 | [**litellm-bedrock-gateway-eks**]([REPO URL]) | LLM gateway on EKS with per-user budgets, rate limits, and IRSA scoped to specific Bedrock models |
 | [**aws-private-llm-app-reference**]([REPO URL]) | CloudFront + WAF in front of a fully private ALB (VPC Origins), NAT-free Fargate, Bedrock over VPC endpoints, Cognito PKCE, and a Step Functions refresh pipeline |
 | [**aws-private-egress-network-firewall**]([REPO URL]) | Zero-internet-egress workloads with domain-allowlisted Network Firewall and SSM-only access |
 | [**jira-dc-aws-iac-reference**]([REPO URL]) | Terraform + Ansible deployment with WAFv2, KMS everywhere, SSM-only access, and a parallel-standup migration with rollback |
-| [**aiops-mlflow**](https://github.com/snteks/aiops-mlflow) | ML-powered AIOps platform with MLflow integration for log anomaly detection and metric prediction across infrastructure services |
-| [**github-actions-oidc-terraform**](https://github.com/snteks/cicd) | Reusable workflows: OIDC auth, plan/apply, drift detection with auto-issues, canary-gated rollouts |
+-->
 
 <details>
 <summary>📸 aiops-mlflow dashboard</summary>
